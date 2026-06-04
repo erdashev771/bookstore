@@ -1,0 +1,47 @@
+.book-detail-page { padding: 40px 0 80px; }
+.back-link { color: var(--gold); text-decoration: none; font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 32px; transition: opacity 0.2s; }
+.back-link:hover { opacity: 0.7; }
+.detail-layout { display: grid; grid-template-columns: 300px 1fr; gap: 56px; margin-bottom: 64px; }
+.detail-img-wrap { border-radius: 12px; overflow: hidden; aspect-ratio: 3/4; background: var(--warm2); }
+.detail-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.detail-placeholder { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; background: linear-gradient(145deg, var(--warm2), var(--warm3)); }
+.detail-placeholder span:first-child { font-size: 64px; }
+.detail-placeholder span:last-child { font-family: var(--font-serif); font-size: 1.1rem; color: var(--ink2); text-align: center; font-style: italic; }
+.detail-cat { font-size: 12px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; }
+.detail-info h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 8px 0; color: var(--ink); }
+.detail-author { color: var(--muted); font-size: 1rem; margin-bottom: 16px; }
+.detail-rating { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+.detail-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.detail-chips span { background: var(--warm2); padding: 4px 12px; border-radius: 20px; font-size: 13px; color: var(--ink2); border: 1px solid var(--border); }
+.detail-desc { color: var(--ink2); line-height: 1.75; margin-bottom: 24px; font-size: 15px; }
+.detail-price { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; margin-bottom: 10px; }
+.in-stock { color: var(--success); font-size: 14px; font-weight: 500; margin-bottom: 20px; }
+.out-stock { color: var(--danger); font-size: 14px; font-weight: 500; margin-bottom: 20px; }
+.detail-cta { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.qty-ctrl { display: flex; align-items: center; border: 1.5px solid var(--border); border-radius: 8px; overflow: hidden; }
+.qty-ctrl button { background: var(--warm); border: none; width: 38px; height: 42px; font-size: 18px; cursor: pointer; font-weight: 600; color: var(--ink2); transition: background 0.15s; }
+.qty-ctrl button:hover { background: var(--warm2); }
+.qty-ctrl span { padding: 0 18px; font-weight: 600; min-width: 44px; text-align: center; font-size: 15px; }
+
+/* Reviews */
+.reviews-wrap { border-top: 1px solid var(--border); padding-top: 48px; }
+.reviews-wrap h2 { font-size: 1.6rem; margin-bottom: 24px; }
+.review-form { padding: 24px; margin-bottom: 32px; }
+.review-form h3 { font-size: 1.1rem; margin-bottom: 14px; }
+.star-pick { display: flex; gap: 4px; margin-bottom: 14px; }
+.star-pick-star { font-size: 26px; cursor: pointer; color: var(--warm3); transition: color 0.15s, transform 0.1s; }
+.star-pick-star.active { color: var(--gold); }
+.star-pick-star:hover { transform: scale(1.2); }
+.review-form textarea { width: 100%; padding: 10px 14px; border: 1.5px solid var(--border); border-radius: 8px; font-family: var(--font-sans); resize: vertical; margin-bottom: 12px; font-size: 14px; }
+.review-card { padding: 20px 0; border-bottom: 1px solid var(--warm2); }
+.review-top { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.reviewer-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: var(--ink); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex-shrink: 0; }
+.review-top strong { display: block; font-size: 14px; margin-bottom: 3px; }
+.review-date { margin-left: auto; font-size: 12px; color: var(--muted); }
+.review-card p { font-size: 14px; color: var(--ink2); line-height: 1.6; padding-left: 46px; }
+.no-reviews { color: var(--muted); font-style: italic; padding: 20px 0; }
+
+@media (max-width: 768px) {
+  .detail-layout { grid-template-columns: 1fr; }
+  .detail-img-wrap { max-height: 320px; aspect-ratio: auto; }
+}
