@@ -1,0 +1,7 @@
+{
+  "name": "bookstore2-clean",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm run build"
+  }
+}
