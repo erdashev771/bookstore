@@ -104,9 +104,10 @@ vercel
 **Yoki GitHub orqali:**
 1. Kodni GitHub ga push qiling
 2. [vercel.com](https://vercel.com) → **New Project** → repo tanlang
-3. Root directory: `frontend`
-4. Environment variables qo'shing
-5. **Deploy!**
+3. Root directory: repo root (`.`)
+4. Build command: `npm run build`
+5. Environment variables qo'shing
+6. **Deploy!**
 
 > **Supabase → Authentication → URL Configuration** da saytingiz domenini qo'shing:
 > Site URL: `https://your-app.vercel.app`
